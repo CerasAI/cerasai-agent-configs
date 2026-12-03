@@ -1,0 +1,23 @@
+{
+  "name": "cerasai-agent-configs",
+  "version": "1.0.0",
+  "description": "Ready-to-use configuration templates and validator for connecting coding agents (Claude Code, OpenCode, Cline, Kilo Code, VS Code, Pi, Codex) to CerasAI.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "validate": "node src/validate.mjs",
+    "test": "node --test test/validate.test.mjs"
+  },
+  "keywords": [
+    "cerasai",
+    "claude-code",
+    "opencode",
+    "cline",
+    "kilo-code",
+    "codex",
+    "coding-agents"
+  ],
+  "license": "MIT"
+}

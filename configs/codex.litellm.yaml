@@ -1,0 +1,14 @@
+model_list:
+  - model_name: deepseek-v4.1-flash
+    litellm_params:
+      model: openai/deepseek-ai/DeepSeek-V4.1-Flash-1017
+      api_base: https://api.cerasai.cloud/v1
+      api_key: os.environ/CERASAI_API_KEY
+      use_chat_completions_api: true
+      additional_drop_params: ["reasoning_effort", "client_metadata"]
+
+litellm_settings:
+  drop_params: true
+
+general_settings:
+  master_key: os.environ/LITELLM_API_KEY

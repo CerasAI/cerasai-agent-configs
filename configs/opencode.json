@@ -1,0 +1,48 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "cerasai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "provider": {
+    "cerasai": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "CerasAI",
+      "options": {
+        "baseURL": "https://api.cerasai.cloud/v1",
+        "apiKey": "{env:CERASAI_API_KEY}"
+      },
+      "models": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "reasoning": true,
+          "limit": {
+            "context": 1048576,
+            "output": 393216
+          }
+        },
+        "zai-org/GLM-5.3-Flash": {
+          "name": "zai-org/GLM-5.3-Flash",
+          "reasoning": true,
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "zai-org/GLM-5.3": {
+          "name": "zai-org/GLM-5.3",
+          "reasoning": true,
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "moonshotai/Kimi-K3.1-Pro": {
+          "name": "moonshotai/Kimi-K3.1-Pro",
+          "reasoning": true,
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        }
+      }
+    }
+  }
+}

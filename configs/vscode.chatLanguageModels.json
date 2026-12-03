@@ -1,0 +1,12 @@
+{
+  "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "url": "https://api.cerasai.cloud/v1/chat/completions",
+  "toolCalling": true,
+  "vision": true,
+  "maxInputTokens": 655360,
+  "maxOutputTokens": 393216,
+  "thinking": true,
+  "supportsReasoningEffort": ["low", "high", "max"],
+  "reasoningEffortFormat": "chat-completions"
+}

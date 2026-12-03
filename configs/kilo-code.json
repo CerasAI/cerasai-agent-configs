@@ -1,0 +1,32 @@
+{
+  "$schema": "https://app.kilo.ai/config.json",
+  "model": "cerasai/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "provider": {
+    "cerasai": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "CerasAI",
+      "options": {
+        "baseURL": "https://api.cerasai.cloud/v1",
+        "apiKey": "{env:CERASAI_API_KEY}"
+      },
+      "models": {
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "reasoning": true,
+          "limit": {
+            "context": 1048576,
+            "output": 393216
+          }
+        },
+        "Qwen/Qwen3.8-27B": {
+          "name": "Qwen/Qwen3.8-27B",
+          "reasoning": true,
+          "limit": {
+            "context": 128000,
+            "output": 32768
+          }
+        }
+      }
+    }
+  }
+}

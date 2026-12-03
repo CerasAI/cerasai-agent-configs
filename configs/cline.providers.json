@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "lastUsedProvider": "openai-compatible",
+  "modes": {},
+  "providers": {
+    "openai-compatible": {
+      "settings": {
+        "provider": "openai-compatible",
+        "apiKey": "${CERASAI_API_KEY}",
+        "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "baseUrl": "https://api.cerasai.cloud/v1",
+        "protocol": "openai-chat",
+        "client": "openai-compatible",
+        "reasoning": {
+          "enabled": true,
+          "effort": "high"
+        },
+        "capabilities": ["reasoning", "streaming", "tools"],
+        "contextWindow": 1048576,
+        "maxTokens": 393216
+      },
+      "tokenSource": "manual"
+    }
+  }
+}

@@ -14,7 +14,7 @@ test("all bundled agent configs pass validation", () => {
   assert.ok(result.checkedFiles.length >= 8);
 });
 
-test("all 6 active CerasAI models are represented across templates", () => {
+test("all active CerasAI models are represented across templates", () => {
   const combined = fs
     .readdirSync(configsDir)
     .map(file => fs.readFileSync(path.join(configsDir, file), "utf8"))
@@ -22,6 +22,7 @@ test("all 6 active CerasAI models are represented across templates", () => {
   for (const modelId of ACTIVE_MODELS) {
     assert.ok(combined.includes(modelId), `Missing model ${modelId} across templates`);
   }
+  assert.doesNotMatch(combined, /Qwen|Nemotron/i, "Retired models must not appear in templates");
 });
 
 test("validator rejects hardcoded secrets and invalid model IDs", () => {

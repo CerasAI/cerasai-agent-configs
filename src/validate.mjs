@@ -6,8 +6,9 @@ export const ACTIVE_MODELS = new Set([
   "zai-org/GLM-5.3-Flash",
   "deepseek-ai/DeepSeek-V4.1-Flash-1017",
   "zai-org/GLM-5.3",
-  "Qwen/Qwen3.8-27B",
-  "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+  "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast",
+  "zai-org/GLM-5.3-Fast",
+  "zai-org/GLM-5.3-Flash-Fast",
   "moonshotai/Kimi-K3.1-Pro",
 ]);
 

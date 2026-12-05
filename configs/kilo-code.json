@@ -18,12 +18,20 @@
             "output": 393216
           }
         },
-        "Qwen/Qwen3.8-27B": {
-          "name": "Qwen/Qwen3.8-27B",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast": {
+          "name": "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast",
           "reasoning": true,
           "limit": {
-            "context": 128000,
-            "output": 32768
+            "context": 1048576,
+            "output": 393216
+          }
+        },
+        "zai-org/GLM-5.3-Fast": {
+          "name": "zai-org/GLM-5.3-Fast",
+          "reasoning": true,
+          "limit": {
+            "context": 1048576,
+            "output": 131072
           }
         }
       }

@@ -13,11 +13,11 @@
           "maxTokens": 393216
         },
         {
-          "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
-          "name": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+          "id": "zai-org/GLM-5.3-Flash-Fast",
+          "name": "zai-org/GLM-5.3-Flash-Fast",
           "reasoning": true,
-          "contextWindow": 128000,
-          "maxTokens": 32768
+          "contextWindow": 1048576,
+          "maxTokens": 131072
         }
       ]
     }
